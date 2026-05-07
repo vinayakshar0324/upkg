@@ -1,0 +1,14 @@
+System
+  OS: Linux
+  Distro: Ubuntu 24.04.1 LTS
+  Version: 24.04
+  Arch: x86_64
+  Kernel: 6.8.0-57-generic
+
+╭─────────┬──────────────────────╮
+│ manager │ path                 │
+├─────────┼──────────────────────┤
+│ apt     │ /usr/bin/apt         │
+│ brew    │ /home/linuxbrew/.linuxbrew/bin/brew │
+╰─────────┴──────────────────────╯
+

@@ -1,0 +1,23 @@
+[
+  {
+    "name": "bash",
+    "version": "5.2.21-2",
+    "manager": "apt",
+    "arch": "amd64",
+    "description": "GNU Bourne Again SHell"
+  },
+  {
+    "name": "git",
+    "version": "2.49.0",
+    "manager": "brew",
+    "arch": null,
+    "description": "Distributed revision control"
+  },
+  {
+    "name": "ripgrep",
+    "version": "14.1.1-1",
+    "manager": "pacman",
+    "arch": "x86_64",
+    "description": "A search tool"
+  }
+]
